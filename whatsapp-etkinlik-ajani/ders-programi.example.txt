@@ -1,0 +1,7 @@
+# Her satıra bir ders: Gün Başlangıç-Bitiş Ders adı
+# Bu saatlere denk gelen etkinlikler sana hiç sorulmaz.
+Pazartesi 09:00-12:00 Matematik
+Salı 13:00-15:00 Fizik
+Çarşamba 10:00-12:00 Kimya
+Perşembe 09:00-11:00 Programlama
+Cuma 14:00-16:00 İngilizce

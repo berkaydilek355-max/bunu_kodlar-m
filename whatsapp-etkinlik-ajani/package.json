@@ -1,0 +1,21 @@
+{
+  "name": "whatsapp-etkinlik-ajani",
+  "version": "1.0.0",
+  "description": "WhatsApp kulüp gruplarındaki etkinlik duyurularını toplayıp ders programına göre soran ve program hazırlayan agent",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.15.0",
+    "dotenv": "^18.0.10",
+    "qrcode-terminal": "^0.12.0",
+    "whatsapp-web.js": "^1.34.8",
+    "zod": "^4.6.7"
+  }
+}
