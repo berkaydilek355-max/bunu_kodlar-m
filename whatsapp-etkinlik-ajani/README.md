@@ -26,6 +26,14 @@ Kulüp WhatsApp gruplarına gelen etkinlik duyurularını arka planda toplar. De
 
 ## Kurulum
 
+### Windows'ta en kolay yol
+
+1. [Node.js](https://nodejs.org) LTS sürümünü kur.
+2. Bu klasördeki **kur.bat** dosyasına çift tıkla. Gerekli parçaları yükler, sırayla API anahtarını, ders programını ve kulüp gruplarını yazman için Not Defteri'ni açar, sonra agent'ı başlatır.
+3. Sonraki seferlerde sadece **baslat.bat** dosyasına çift tıkla.
+
+### Elle kurulum
+
 Gerekenler: [Node.js](https://nodejs.org) 20 veya üstü, Google Chrome'un çalışabildiği bir bilgisayar.
 
 ```bash
